@@ -4,7 +4,7 @@ Formatka – program do projektowania szaf, kuchni i mebli z płyt (Windows).
 
 ## Pobieranie
 
-**[Pobierz instalator Formatka 0.99.82](https://github.com/piotr96muszynski-collab/formatka-wydania/releases/download/v0.99.82/Formatka-0.99.82-setup.exe)**, uruchom go i gotowe. Po instalacji program sam sprawdza i pobiera nowe wersje – instalator pobierasz tylko raz.
+**[Pobierz instalator Formatka 0.99.83](https://github.com/piotr96muszynski-collab/formatka-wydania/releases/download/v0.99.83/Formatka-0.99.83-setup.exe)**, uruchom go i gotowe. Po instalacji program sam sprawdza i pobiera nowe wersje – instalator pobierasz tylko raz.
 
 Przy pierwszym uruchomieniu Windows może pokazać okno *System Windows ochronił ten komputer* – kliknij **Więcej informacji** → **Uruchom mimo to**.
 
